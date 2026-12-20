@@ -1,6 +1,6 @@
 namespace messaging_delayed;
 import std;
-import .internal.core;
+import .internal.messaging_delayed_core;
 
 struct DelayedQueue {
     max_delay_sec: i64      = 3600,
@@ -46,5 +46,5 @@ fn send_later(q: DelayedQueue&, now_sec: i64, delay_sec: i64) -> ScheduleResult 
 }
 
 fn due_count(q: DelayedQueue, now_sec: i64) -> i64 {
-    return core::count_due(q.due_at, q.active, q.count, now_sec);
+    return messaging_delayed_core::count_due(q.due_at, q.active, q.count, now_sec);
 }
