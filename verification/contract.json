@@ -1,0 +1,8 @@
+{
+  "scope": "延迟消息投递调度器：校验延迟时长不超过最大窗口并支持到期批量弹出。",
+  "domain": "延迟秒数边界（负数/0/窗口内/超窗）及队列满载组合。",
+  "mutant": [
+    "delay_sec < 0 || delay_sec > q.max_delay_sec",
+    "delay_sec < 0 || delay_sec >= q.max_delay_sec"
+  ]
+}
