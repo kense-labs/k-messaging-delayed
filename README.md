@@ -1,6 +1,6 @@
 # k-messaging-delayed
 
-K0579 · 延迟投递 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0579 · 延迟投递 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 延迟消息投递调度器：校验延迟时长不超过最大窗口并支持到期批量弹出。
 
@@ -11,7 +11,7 @@ K0579 · 延迟投递 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import messaging_delayed;`：
 
 ```sh
-k add kense-labs/k-messaging-delayed --version "^0.1.0"
+k add kense-labs/k-messaging-delayed --version "^0.1.1"
 k lock
 k audit
 ```
