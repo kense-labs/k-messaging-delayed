@@ -22,5 +22,11 @@ fn main() {
     // 03: isolated replay
     let r3 = messaging_delayed::send_later(q2, 50, 30);
     assert(r3.ok && r3.deliver_at == 80 && q2.count == 1);
+    // diagnostic coverage
+    assert(messaging_delayed::delayed_diagnostic(0) == "ok");
+    assert(messaging_delayed::delayed_diagnostic(1) == "invalid_delay_duration");
+    assert(messaging_delayed::delayed_diagnostic(2) == "delayed_queue_full");
+    assert(messaging_delayed::delayed_diagnostic(99) == "unknown_delayed_error");
+    assert(messaging_delayed::delayed_diagnostic(-1) == "unknown_delayed_error");
     print("E2E OK");
 }
